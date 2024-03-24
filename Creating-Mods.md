@@ -1,9 +1,14 @@
 <ul>
-<li>1. Install BepInEx to Millennia following the [official guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html)</li>
-<ul>
-2. Setup the development environment (following the [BepInEx guide](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/index.html))
-  2.1 install a [.netsdk](https://dotnet.microsoft.com/download)
-  2.1 install the BepInEx templates by running ``dotnet new -i BepInEx.Templates --nuget-source https://nuget.bepinex.dev/v3/index.json``
+  <li>1. Install BepInEx to Millennia following the [official guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html)</li>
+  <li>2. Setup the development environment (following the [BepInEx guide](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/index.html))</li>
+  <ul>
+    <li>2.1 install a [.netsdk](https://dotnet.microsoft.com/download)</li>
+    <li>2.2 install the BepInEx templates by running ``dotnet new -i BepInEx.Templates --nuget-source https://nuget.bepinex.dev/v3/index.json``</li>
+  </ul>
+</ul>
+
+  
+  
 3. Setup the project
   3.1 navigate with the terminal to your projects directory
   3.2 run ``dotnet new bepinex5plugin -n PLUGIN_NAME -T netstandard2.0 -U 2019.4.40``
