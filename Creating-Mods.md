@@ -1,0 +1,14 @@
+1. Install BepInEx to Millennia following the [official guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html)
+2. Setup the development environment (following the [BepInEx guide](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/index.html))
+  1. install a [.netsdk](https://dotnet.microsoft.com/download)
+  2. install the BepInEx templates by running ``dotnet new -i BepInEx.Templates --nuget-source https://nuget.bepinex.dev/v3/index.json``
+3. Setup the project
+  1. navigate with the terminal to your projects directory
+  2. run ``dotnet new bepinex5plugin -n PLUGIN_NAME -T netstandard2.0 -U 2019.4.40``
+4. Develop your plugin
+  1. investigate the game using dnSpy
+  2. use Harmony to patch the game (see [Harmony - Patching](https://harmony.pardeike.net/articles/patching.html)
+5. Test your plugin
+  1. build your solution
+  2. copy the created PLUGIN_NAME to ``Millennia\BepInEx\plugins\PLUGIN_NAME\PLUGIN_NAME.dll``
+  3. run the game
