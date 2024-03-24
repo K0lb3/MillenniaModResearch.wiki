@@ -1,4 +1,6 @@
-1. Install BepInEx to Millennia following the [official guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html)
+<ul>
+<li>1. Install BepInEx to Millennia following the [official guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html)</li>
+<ul>
 2. Setup the development environment (following the [BepInEx guide](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/index.html))
   2.1 install a [.netsdk](https://dotnet.microsoft.com/download)
   2.1 install the BepInEx templates by running ``dotnet new -i BepInEx.Templates --nuget-source https://nuget.bepinex.dev/v3/index.json``
